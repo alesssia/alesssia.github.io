@@ -16,7 +16,7 @@ Regione Gonzole 10, 10043, Orbassano, Turin, Italy
 
 ## Brief Vitae
 
-Alessia Visconti is an assistant professor (tenure track) at the [Department of Clinical and Biological Sciences](https://www.clinbio.unito.it/do/home.pl), University of Turin, Italy. 
+Alessia Visconti is an associate professor at the [Department of Clinical and Biological Sciences](https://www.clinbio.unito.it/do/home.pl), University of Turin, Italy. 
 
 Previously, she has been a research fellow at the [Department of Twin Research & Genetic Epidemiology](http://www.twinsuk.ac.uk/), King's College London, a research associate at the Department of Genomics of Common Disease, School of Public Health, Imperial College London, and a postdoctoral fellow at the Department of Computer Science, University of Turin, Italy.
 

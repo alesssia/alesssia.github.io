@@ -17,6 +17,8 @@ title: Publications
 
 ###  Journals
 
+- Zanzi R., Louca P. Lin Y., Pope R. **Visconti A.**, Wong K.E., Michelotti G., Berry S.E., Wolf J., Asnicar F., Segata N., Spector T.D., Falchi M., Ambrogi F., Roschel H., Lixandrão M., Muhamadali H., Isanejad M.<sup>‡</sup>, and Menni C.<sup>‡</sup>, *Circulating, fecal and intramuscular branched-chain amino acids show distinct associations with host genetics, skeletal muscle mass, and the gut microbiome*, Gut Microbes, 2026, [doi:10.1080/19490976.2026.2770264](https://www.tandfonline.com/doi/full/10.1080/19490976.2026.2770264)
+
 - Louca P.<sup>†</sup>, Mirzaei M.K.<sup>†</sup>, Kouraki A., Khamespanah E., Lin Y., Peng X., Pope R., **Visconti A.**, Asnicar F., Kirk D., Costeira R., Segata N., Falchi M., Bell J.T., Spector T.D., Edwards L.A., Deng L.<sup>‡</sup>, Valdes A.M.<sup>‡</sup>, and Menni C.<sup>‡</sup>, *Population-level characterisation of the human gut phageome and its association with microbial metabolites*, Nature Communications, 2026, doi:10.1038/s41467-026-79230-0
 
 - Kirk, D., Khamespanah, E., Louca, P., **Visconti, A.**, Pope, R., Asnicar, F., Berry S.E., Wolf J., Segata N., Spector T.D., Falchi M., Williams F.M.K., Mirzaei M.K.<sup>‡</sup>, Deng L<sup>‡</sup>. and Menni, C.<sup>‡</sup>, *Large-scale shotgun metagenomic analysis of gut bacteria–phage interactions in irritable bowel syndrome*, Gut, 2026, [doi:10.1136/gutjnl-2026-338807](https://doi.org/10.1136/gutjnl-2026-338807) 
